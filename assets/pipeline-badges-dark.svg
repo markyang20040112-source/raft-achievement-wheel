@@ -1,0 +1,21 @@
+<svg width="804" height="44" viewBox="0 0 804 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="12.5" font-weight="700">
+    <rect x="1" y="4" width="182" height="36" rx="8" fill="#122930" stroke="#2C8B9F" stroke-width="1.2" />
+    <text x="92" y="26" text-anchor="middle" fill="#5DBACD">01 選分類與配重模式</text>
+
+    <text x="197" y="26" text-anchor="middle" fill="#9FB0C3">→</text>
+
+    <rect x="212" y="4" width="162" height="36" rx="8" fill="#18271A" stroke="#5E8F56" stroke-width="1.2" />
+    <text x="293" y="26" text-anchor="middle" fill="#8FBA88">02 轉出下一項目標</text>
+
+    <text x="388" y="26" text-anchor="middle" fill="#9FB0C3">→</text>
+
+    <rect x="403" y="4" width="176" height="36" rx="8" fill="#2B1C14" stroke="#CA6F35" stroke-width="1.2" />
+    <text x="491" y="26" text-anchor="middle" fill="#ECA072">03 照提示達成後打勾</text>
+
+    <text x="593" y="26" text-anchor="middle" fill="#9FB0C3">→</text>
+
+    <rect x="608" y="4" width="188" height="36" rx="8" fill="#2C1922" stroke="#C46487" stroke-width="1.2" />
+    <text x="702" y="26" text-anchor="middle" fill="#E89BB6">04 掃碼或雲端同步進度</text>
+  </g>
+</svg>

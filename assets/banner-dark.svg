@@ -1,0 +1,91 @@
+<svg width="1120" height="265" viewBox="0 0 1120 265" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="bannerClipDark">
+      <rect x="1" y="1" width="1118" height="263" rx="14" />
+    </clipPath>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect x="1" y="1" width="1118" height="263" rx="14" fill="#161B22" />
+
+  <!-- Top 4-Color Structural Rail -->
+  <g clip-path="url(#bannerClipDark)">
+    <rect x="0" y="0" width="280" height="5" fill="#CA6F35" />
+    <rect x="280" y="0" width="280" height="5" fill="#2C8B9F" />
+    <rect x="560" y="0" width="280" height="5" fill="#5E8F56" />
+    <rect x="840" y="0" width="280" height="5" fill="#C46487" />
+  </g>
+
+  <!-- Outer Border & Divider -->
+  <rect x="1" y="1" width="1118" height="263" rx="14" stroke="#30363D" stroke-width="1.5" />
+  <line x1="650" y1="28" x2="650" y2="237" stroke="#21262D" stroke-width="1" />
+
+  <!-- Left Editorial Column -->
+  <text x="40" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#5DBACD">
+    RAFT · ACHIEVEMENT ROULETTE WEBSITE
+  </text>
+  <text x="40" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="28" font-weight="800" fill="#F0F6FC">
+    《Raft》全成就命運轉盤網站
+  </text>
+  <text x="40" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="500" fill="#C9D1D9">
+    主線全破卻盯著未解成就發愁？把挑下一個目標變成命運轉盤小遊戲，
+  </text>
+  <text x="40" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="14" font-weight="500" fill="#C9D1D9">
+    依全球達成率動態配重，破關後打勾記錄並掃碼跨裝置接續進度。
+  </text>
+
+  <!-- 4 Micro-Translucent Dark Badges -->
+  <g transform="translate(40, 184)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="12.5" font-weight="700">
+    <rect x="0" y="0" width="134" height="34" rx="8" fill="#18271A" stroke="#5E8F56" stroke-width="1" />
+    <text x="67" y="21" text-anchor="middle" fill="#8FBA88">免費網站即開即用</text>
+
+    <rect x="144" y="0" width="126" height="34" rx="8" fill="#122930" stroke="#2C8B9F" stroke-width="1" />
+    <text x="207" y="21" text-anchor="middle" fill="#5DBACD">全球達成率配重</text>
+
+    <rect x="280" y="0" width="126" height="34" rx="8" fill="#2B1C14" stroke="#CA6F35" stroke-width="1" />
+    <text x="343" y="21" text-anchor="middle" fill="#ECA072">破關提示與進度</text>
+
+    <rect x="416" y="0" width="126" height="34" rx="8" fill="#2C1922" stroke="#C46487" stroke-width="1" />
+    <text x="479" y="21" text-anchor="middle" fill="#E89BB6">掃碼跨裝置同步</text>
+  </g>
+
+  <!-- Right Weighted Wheel Schematic -->
+  <g transform="translate(678, 28)">
+    <rect x="0" y="0" width="404" height="209" rx="12" fill="#1C2128" stroke="#30363D" stroke-width="1" />
+    <text x="18" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#9FB0C3">
+      WEIGHTED WHEEL PREVIEW
+    </text>
+
+    <!-- Brightened Dark-Mode Weighted Roulette Wheel (center 90, 102, r 54) -->
+    <path d="M 90 102 L 90 48 A 54 54 0 0 1 131.37 136.71 Z" fill="#5E8F56" fill-opacity="0.72" stroke="#161B22" stroke-width="1.8" />
+    <path d="M 90 102 L 131.37 136.71 A 54 54 0 0 1 51.82 140.18 Z" fill="#2C8B9F" fill-opacity="0.74" stroke="#161B22" stroke-width="1.8" />
+    <path d="M 90 102 L 51.82 140.18 A 54 54 0 0 1 39.26 83.53 Z" fill="#CA6F35" fill-opacity="0.72" stroke="#161B22" stroke-width="1.8" />
+    <path d="M 90 102 L 39.26 83.53 A 54 54 0 0 1 67.18 53.06 Z" fill="#C46487" fill-opacity="0.72" stroke="#161B22" stroke-width="1.8" />
+    <path d="M 90 102 L 67.18 53.06 A 54 54 0 0 1 90 48 Z" fill="#3E7C8D" fill-opacity="0.65" stroke="#161B22" stroke-width="1.8" />
+    <circle cx="90" cy="102" r="54" stroke="#5DBACD" stroke-width="2" fill="none" />
+    <path d="M 83 36 L 97 36 L 90 49 Z" fill="#ECA072" stroke="#161B22" stroke-width="1.2" />
+    <circle cx="90" cy="102" r="16" fill="#161B22" stroke="#5DBACD" stroke-width="2" />
+    <circle cx="90" cy="94" r="2.3" stroke="#5DBACD" stroke-width="1.6" fill="none" />
+    <line x1="90" y1="96.5" x2="90" y2="109.5" stroke="#5DBACD" stroke-width="1.6" stroke-linecap="round" />
+    <line x1="85.5" y1="100.5" x2="94.5" y2="100.5" stroke="#5DBACD" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M 84 106 Q 90 112 96 106" stroke="#5DBACD" stroke-width="1.6" stroke-linecap="round" fill="none" />
+
+    <!-- Tier Weight Explanations -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="700">
+      <rect x="166" y="45" width="220" height="32" rx="8" fill="#18271A" stroke="#5E8F56" stroke-width="1.1" />
+      <text x="180" y="65" fill="#8FBA88">入門成就 · 優先高權重</text>
+
+      <rect x="166" y="85" width="220" height="32" rx="8" fill="#122930" stroke="#2C8B9F" stroke-width="1.1" />
+      <text x="180" y="105" fill="#5DBACD">中後期挑戰 · 漸進遞增</text>
+
+      <rect x="166" y="125" width="220" height="32" rx="8" fill="#2C1922" stroke="#C46487" stroke-width="1.1" />
+      <text x="180" y="145" fill="#E89BB6">稀有彩蛋 · 可切反向地獄</text>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <rect x="18" y="170" width="368" height="25" rx="6" fill="#2B1C14" stroke="#CA6F35" stroke-width="1" />
+    <text x="202" y="187" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="12" font-weight="700" fill="#ECA072">
+      ✓ 轉出目標即看解法提示，破關後再打勾存檔
+    </text>
+  </g>
+</svg>
